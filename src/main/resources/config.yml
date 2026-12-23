@@ -1,0 +1,17 @@
+# DoomHeroes - Einstellungen
+# Die Kräfte werden mit /hero vergeben (nur OP). Bedienung: Taste F = Kraft 1, Schleichen + F = Kraft 2.
+
+effects:
+  aura: true              # Leuchtende Aura um Spieler mit Heldenkräften
+
+nametag:
+  enabled: true           # Heldenname schwebt über dem Spielernamen
+  height-offset: 0.75     # Höhe über dem normalen Namen (zu hoch/zu tief? hier ändern)
+
+items:
+  give: true              # Ausrüstungs-Item (mit Resource Pack: eigenes Aussehen) beim Aktivieren geben
+
+targets:                  # Wen die Kräfte treffen
+  monsters: true
+  players: true           # auf false setzen, wenn Spieler nicht verletzt werden sollen
+  animals: false

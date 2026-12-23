@@ -1,0 +1,16 @@
+name: DoomHeroes
+version: ${project.version}
+main: com.doommod.DoomPlugin
+api-version: '1.21'
+description: DOOM Heldenprotokoll - 8 Superhelden per /hero (nur OP), Kräfte per Taste F
+authors: [DOOM]
+commands:
+  hero:
+    description: Öffnet das Heldenprotokoll oder vergibt Heldenkräfte (nur OP)
+    usage: /hero [menu|<held> [Spieler] [einstellung=wert ...]|off [Spieler]|items [Spieler]|status [Spieler]|reload]
+    aliases: [doom, heroes]
+    permission: doom.admin
+permissions:
+  doom.admin:
+    description: Erlaubt /hero (Heldenkräfte vergeben)
+    default: op
